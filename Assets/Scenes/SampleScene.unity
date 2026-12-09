@@ -1254,12 +1254,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c525669c8b9da5840808b59d6618d9b3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameControllerScript
-  proposedLettersBlock: {fileID: 0}
-  hiddenWord: {fileID: 0}
-  attemptsLeft: {fileID: 0}
-  submitButton: {fileID: 0}
-  letterInput: {fileID: 0}
+  proposedLettersBlock: {fileID: 909979145}
+  hiddenWord: {fileID: 1478225330}
+  attemptsLeft: {fileID: 197971751}
+  submitButton: {fileID: 1799192686}
+  letterInput: {fileID: 529573924}
   attemptsMessage: 'Tentatives restantes : '
+  hangman: {fileID: 715210246}
 --- !u!1 &1374156269
 GameObject:
   m_ObjectHideFlags: 0
@@ -1777,8 +1778,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: GameController, Assembly-CSharp
+      - m_Target: {fileID: 1136953035}
+        m_TargetAssemblyTypeName: GameControllerScript, Assembly-CSharp
         m_MethodName: CheckLetterFromInput
         m_Mode: 1
         m_Arguments:
